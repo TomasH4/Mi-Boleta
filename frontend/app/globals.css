@@ -6,7 +6,7 @@
 
 /* ——— Tokens ——————————————————————————————————— */
 :root {
-  /* Paleta principal – Blanco roto + Rosado + Azul */
+  /* Paleta principal – Blanco roto + Morado */
   --clr-bg: #f5f3f0;
   --clr-surface: #ffffff;
   --clr-surface-2: #faf8f6;
@@ -14,11 +14,11 @@
   --clr-border: rgba(0, 0, 0, 0.08);
   --clr-border-2: rgba(0, 0, 0, 0.13);
 
-  /* Acento primario: Rosado */
-  --clr-primary: #e84393;
-  --clr-primary-lt: #fd79a8;
-  --clr-primary-dk: #c0357a;
-  --clr-primary-glo: rgba(232, 67, 147, 0.12);
+  /* Acento primario: Morado */
+  --clr-primary: #a855f7;
+  --clr-primary-lt: #c084fc;
+  --clr-primary-dk: #9333ea;
+  --clr-primary-glo: rgba(168, 85, 247, 0.12);
 
   /* Acento secundario: Azul */
   --clr-gold: #4a7dff;
@@ -41,7 +41,7 @@
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
   --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.10);
-  --shadow-primary: 0 4px 20px rgba(232, 67, 147, 0.20);
+  --shadow-primary: 0 4px 20px rgba(168, 85, 247, 0.20);
 
   /* Radios */
   --radius-sm: 6px;
@@ -168,7 +168,7 @@ video {
 .btn-primary:hover:not(:disabled) {
   background: linear-gradient(135deg, var(--clr-primary-lt), var(--clr-primary));
   transform: translateY(-1px);
-  box-shadow: 0 6px 32px rgba(232, 67, 147, 0.30);
+  box-shadow: 0 6px 32px rgba(168, 85, 247, 0.30);
 }
 
 .btn-primary:active:not(:disabled) {
@@ -334,9 +334,9 @@ select.input option {
 
 /* ——— Badges de tipo de juego ——————————————— */
 .badge-type {
-  background: rgba(232, 67, 147, 0.12);
+  background: rgba(168, 85, 247, 0.12);
   color: var(--clr-primary-lt);
-  border: 1px solid rgba(232, 67, 147, 0.25);
+  border: 1px solid rgba(168, 85, 247, 0.25);
   padding: 0.2rem 0.6rem;
   border-radius: var(--radius-full);
   font-size: 0.72rem;
@@ -351,7 +351,7 @@ select.input option {
   justify-content: center;
   padding: 2rem;
   background:
-    radial-gradient(ellipse at 20% 50%, rgba(232, 67, 147, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 20% 50%, rgba(168, 85, 247, 0.08) 0%, transparent 60%),
     radial-gradient(ellipse at 80% 20%, rgba(74, 125, 255, 0.06) 0%, transparent 60%),
     var(--clr-bg);
 }
@@ -519,7 +519,7 @@ select.input option {
 .nav-item.active {
   background: var(--clr-primary-glo);
   color: var(--clr-primary-lt);
-  border-color: rgba(232, 67, 147, 0.3);
+  border-color: rgba(168, 85, 247, 0.3);
   font-weight: 600;
 }
 
